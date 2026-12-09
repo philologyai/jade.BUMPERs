@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Need a Dot",
+      "hasCanvas": false,
+      "bodyTextLen": 1866,
+      "bodyTextHash": "1cb4c400ab650dc83eda0da7a1722e9645a4437c29e16dc488dfcf48dd5cb22f",
+      "bodyTextPrefix": "Need a dot. Desks Record Slip 0 DOMAIN REGISTRATION · SHARED HOS",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Need a Dot",
+      "hasCanvas": false,
+      "bodyTextLen": 1853,
+      "bodyTextHash": "8683258ca87241f02fb1e802009d733844341da3d32f4e462add40b5755890c5",
+      "bodyTextPrefix": "Need a dot. Slip 0 DOMAIN REGISTRATION · SHARED HOSTING Need a d",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
